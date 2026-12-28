@@ -120,3 +120,14 @@ The project demonstrates the development of a responsive corporate website using
 **Project:** PRODESK IT and Engineering Services – Corporate Website
 
 **Technologies:** HTML5, CSS3 and JavaScript
+
+LIVE WEBSITE URL:
+https://nsktnh-spec.github.io/PRODESK-IT-Website/
+
+WEBSITE SCREENSHOTS : 
+HOMEPAGE.png,
+ABOUT.png,
+SERVICES.png,
+OUR APPROACH.png,
+CONTACT.png,
+FOOTER.png
