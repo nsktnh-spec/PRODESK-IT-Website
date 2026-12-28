@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@source "./index.html";
+
+/* PRODESK DESIGN ENHANCEMENTS */
+
+:root {
+    --prodesk-gold: #D6B15E;
+    --prodesk-gold-hover: #E8C979;
+}
+
+/* Slightly larger text */
+body {
+    font-size: 16px;
+}
+
+/* Golden heading highlights */
+.hero h1 span,
+.section-heading h2 span,
+.contact-cta h2 span {
+    color: var(--prodesk-gold) !important;
+}
+
+/* Golden buttons */
+.primary-button,
+.nav-cta {
+    background-color: var(--prodesk-gold) !important;
+    color: #101827 !important;
+    border-color: var(--prodesk-gold) !important;
+    font-weight: 700;
+}
+
+.primary-button:hover,
+.nav-cta:hover {
+    background-color: var(--prodesk-gold-hover) !important;
+    border-color: var(--prodesk-gold-hover) !important;
+}

@@ -1,0 +1,553 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Prodesk IT helps businesses transform complex challenges into meaningful digital experiences through technology, engineering and innovation.">
+    <meta name="keywords" content="Prodesk IT, enterprise technology, software engineering, cloud solutions, digital transformation">
+    <meta name="author" content="Prodesk IT">
+    <meta name="theme-color" content="#0B1220">
+
+    <title>Prodesk IT | Technology That Moves Business Forward</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- TAILWIND CSS BUILD -->
+    <link rel="stylesheet" href="./tailwind-output.css">
+
+    <!-- CUSTOM BRAND, THEME, GLASSMORPHISM AND COMPONENT STYLES -->
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" type="image/png" href="assets/prodesk-logo.png">
+
+    <!-- JAVASCRIPT FILE CONNECTION -->
+    <script src="./script.js" defer></script>
+</head>
+
+<body class="theme-dark min-h-screen antialiased">
+
+    <!-- HEADER -->
+    <header class="site-header sticky top-0 z-[1000] w-full">
+        <nav class="navbar mx-auto flex items-center justify-between" aria-label="Main navigation">
+
+            <a href="#home" class="logo" aria-label="Prodesk IT Home">
+                <img src="assets/prodesk-logo.png"
+                     alt="Prodesk IT Logo"
+                     class="logo-image">
+            </a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Expertise</a></li>
+                <li><a href="#approach" class="nav-link">Our Approach</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions flex items-center">
+
+                <button type="button"
+                        class="theme-toggle"
+                        id="theme-toggle"
+                        aria-label="Switch theme">
+                    <span class="theme-icon" aria-hidden="true">☼</span>
+                </button>
+
+                <a href="#contact" class="nav-cta">
+                    Let's Connect <span aria-hidden="true">↗</span>
+                </a>
+
+                <button type="button"
+                        class="menu-toggle"
+                        id="menu-toggle"
+                        aria-label="Open navigation menu"
+                        aria-expanded="false"
+                        aria-controls="nav-links">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="w-full">
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero relative flex items-center overflow-hidden" aria-labelledby="hero-title">
+            <div class="hero-container mx-auto grid w-full items-center">
+
+                <div class="hero-content">
+
+                    <p class="hero-eyebrow">
+                        TECHNOLOGY · ENGINEERING · INNOVATION
+                    </p>
+
+                    <h1 id="hero-title">
+                        Technology That Transforms
+                        <span>Complexity Into Opportunity.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        We help businesses navigate an evolving
+                        digital landscape through thoughtful
+                        engineering, intelligent solutions and
+                        technology built around real-world needs.
+                    </p>
+
+                    <div class="hero-actions mt-8 flex flex-wrap items-center gap-3">
+                        <a href="#services" class="primary-button">
+                            Explore Our Expertise
+                            <span aria-hidden="true">↗</span>
+                        </a>
+
+                        <a href="#about" class="secondary-button">
+                            Discover Prodesk
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-note">
+                        <span class="note-indicator"></span>
+                        Building meaningful technology.
+                        Creating lasting business value.
+                    </div>
+
+                </div>
+
+                <div class="hero-visual flex min-w-0 items-center justify-center">
+                    <img src="assets/prodesk-hero.png"
+                         alt="PRODESK IT Cloud Solutions, Software Engineering and Digital Transformation"
+                         class="hero-image">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about section-padding border-y"
+                 aria-labelledby="about-title">
+
+            <div class="section-heading mx-auto text-center">
+
+                <p class="section-eyebrow">BEYOND TECHNOLOGY</p>
+
+                <h2 id="about-title">
+                    Building Technology
+                    With a <span>Purpose.</span>
+                </h2>
+
+                <p class="section-intro">
+                    Progress begins when technology is aligned
+                    with the challenges that matter.
+                </p>
+
+            </div>
+
+            <div class="about-content mx-auto grid w-full items-stretch">
+
+                <div class="about-description">
+
+                    <h3>
+                        Turning complex challenges into
+                        meaningful digital progress.
+                    </h3>
+
+                    <p>
+                        At Prodesk IT, we believe technology
+                        should do more than support business
+                        operations. It should create new
+                        possibilities, simplify complexity
+                        and enable sustainable growth.
+                    </p>
+
+                    <p>
+                        Our approach brings together
+                        engineering expertise, strategic
+                        thinking and a commitment to delivering
+                        solutions that address practical
+                        business requirements.
+                    </p>
+
+                    <a href="#services" class="text-link">
+                        Discover Our Capabilities
+                        <span aria-hidden="true">→</span>
+                    </a>
+
+                </div>
+
+                <div class="about-highlight relative flex flex-col justify-center overflow-hidden">
+
+                    <p class="highlight-label">OUR PURPOSE</p>
+
+                    <h3>
+                        Making technology
+                        work better for
+                        business.
+                    </h3>
+
+                    <p>
+                        From the first idea to the final
+                        implementation, we focus on creating
+                        solutions with clarity, purpose
+                        and measurable business relevance.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="services" class="services section-padding border-b"
+                 aria-labelledby="services-title">
+
+            <div class="section-heading services-heading mx-auto text-center">
+
+                <p class="section-eyebrow">OUR EXPERTISE</p>
+
+                <h2 id="services-title">
+                    Technology Solutions
+                    for a <span>Changing World.</span>
+                </h2>
+
+                <p class="section-intro">
+                    We bring technology and business thinking
+                    together to create solutions that support
+                    innovation, efficiency and long-term progress.
+                </p>
+
+            </div>
+
+            <div class="service-container mx-auto grid w-full">
+
+                <!-- SERVICE 1 -->
+                <article class="service-card flex flex-col items-start">
+
+                    <div class="service-card-top flex w-full items-center justify-between">
+                        <span class="service-number">01</span>
+                        <span class="service-icon" aria-hidden="true">&lt;/&gt;</span>
+                    </div>
+
+                    <h3>Software Engineering</h3>
+
+                    <p>
+                        Transform business requirements
+                        into reliable digital products
+                        through thoughtful development,
+                        modern architecture and
+                        user-focused engineering.
+                    </p>
+
+                    <a href="#contact"
+                       class="service-link"
+                       aria-label="Enquire about Software Engineering">
+                        Explore Capability
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                </article>
+
+                <!-- SERVICE 2 -->
+                <article class="service-card flex flex-col items-start">
+
+                    <div class="service-card-top flex w-full items-center justify-between">
+                        <span class="service-number">02</span>
+                        <span class="service-icon" aria-hidden="true">◈</span>
+                    </div>
+
+                    <h3>Cloud &amp; Intelligent Solutions</h3>
+
+                    <p>
+                        Support digital modernization
+                        through scalable cloud approaches,
+                        intelligent technologies and
+                        solutions designed for evolving
+                        business environments.
+                    </p>
+
+                    <a href="#contact"
+                       class="service-link"
+                       aria-label="Enquire about Cloud and Intelligent Solutions">
+                        Explore Capability
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                </article>
+
+                <!-- SERVICE 3 -->
+                <article class="service-card flex flex-col items-start">
+
+                    <div class="service-card-top flex w-full items-center justify-between">
+                        <span class="service-number">03</span>
+                        <span class="service-icon" aria-hidden="true">⬡</span>
+                    </div>
+
+                    <h3>Digital Transformation</h3>
+
+                    <p>
+                        Rethink traditional processes
+                        and strengthen digital capabilities
+                        through technology-led strategies
+                        that support business evolution.
+                    </p>
+
+                    <a href="#contact"
+                       class="service-link"
+                       aria-label="Enquire about Digital Transformation">
+                        Explore Capability
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                </article>
+
+            </div>
+        </section>
+
+        <!-- APPROACH SECTION -->
+        <section id="approach" class="approach section-padding border-y"
+                 aria-labelledby="approach-title">
+
+            <div class="section-heading mx-auto text-center">
+
+                <p class="section-eyebrow">THE WAY WE WORK</p>
+
+                <h2 id="approach-title">
+                    Principles That
+                    <span>Move Us Forward.</span>
+                </h2>
+
+                <p class="section-intro">
+                    Strong outcomes begin with a clear
+                    philosophy and a consistent approach
+                    to solving problems.
+                </p>
+
+            </div>
+
+            <div class="approach-container mx-auto grid w-full">
+
+                <article class="approach-item">
+                    <span class="approach-number">01 /</span>
+                    <h3>Precision</h3>
+                    <p>
+                        We value clarity, attention to detail
+                        and thoughtful execution in every
+                        stage of the engineering process.
+                    </p>
+                </article>
+
+                <article class="approach-item">
+                    <span class="approach-number">02 /</span>
+                    <h3>Velocity</h3>
+                    <p>
+                        We believe in purposeful progress,
+                        efficient collaboration and
+                        adapting to changing requirements.
+                    </p>
+                </article>
+
+                <article class="approach-item">
+                    <span class="approach-number">03 /</span>
+                    <h3>Transparency</h3>
+                    <p>
+                        We value open communication,
+                        shared understanding and
+                        clarity throughout the process.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CONTACT CTA SECTION -->
+        <section id="contact" class="contact-cta relative overflow-hidden text-center" aria-labelledby="cta-title">
+
+            <div class="contact-content mx-auto w-full">
+
+                <div class="cta-content">
+                    <p class="section-eyebrow">LET'S MOVE FORWARD</p>
+
+                    <h2 id="cta-title">
+                        Your Next Big Idea
+                        Deserves the Right
+                        <span>Technology Partner.</span>
+                    </h2>
+
+                    <p>
+                        Every meaningful transformation starts with a conversation.
+                        Contact the Prodesk IT team at our offices or reach us directly.
+                    </p>
+
+                    <a href="#contact-details" class="primary-button contact-start">
+                        Start a Conversation <span aria-hidden="true">↘</span>
+                    </a>
+                </div>
+
+                <div class="contact-details-grid grid text-left" id="contact-details">
+
+                    <article class="contact-card">
+                        <span class="contact-label">Corporate Office</span>
+                        <h3>Bengaluru Corporate Office</h3>
+
+                        <address>
+                            Unit 101, Oxford Towers, 139/88,<br>
+                            HAL Old Airport Road, Kodihalli,<br>
+                            Bangalore, Karnataka, India – 560008
+                        </address>
+
+                        <div class="contact-actions">
+                            <a class="contact-action"
+                               href="https://www.google.com/maps/search/?api=1&query=Unit+101%2C+Oxford+Towers%2C+139%2F88%2C+HAL+Old+Airport+Road%2C+Kodihalli%2C+Bangalore%2C+Karnataka+560008"
+                               target="_blank" rel="noopener noreferrer">
+                                Get Directions ↗
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="contact-card">
+                        <span class="contact-label">Development Center</span>
+                        <h3>North India Development Center</h3>
+
+                        <address>
+                            4th Floor, 91springboard building,<br>
+                            Plot No. D-107, Vyapar Marg,<br>
+                            Sector 2, Noida, Uttar Pradesh 201301
+                        </address>
+
+                        <div class="contact-actions">
+                            <a class="contact-action"
+                               href="https://www.google.com/maps/search/?api=1&query=4th+Floor%2C+91springboard+building%2C+Plot+No.+D-107%2C+Vyapar+Marg%2C+Sector+2%2C+Noida%2C+Uttar+Pradesh+201301"
+                               target="_blank" rel="noopener noreferrer">
+                                Get Directions ↗
+                            </a>
+                        </div>
+                    </article>
+
+                    <div class="contact-direct flex flex-wrap items-center justify-center" aria-label="Direct contact details">
+                        <a href="tel:+918851407750">Call: +91 88514 07750</a>
+                        <a href="mailto:info@prodesk.in">Email: info@prodesk.in</a>
+                        <a href="https://wa.me/918851407750"
+                           target="_blank" rel="noopener noreferrer">
+                            WhatsApp ↗
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer border-t">
+
+        <div class="footer-content mx-auto grid w-full">
+
+            <!-- FOOTER BRAND -->
+            <div class="footer-brand">
+
+                <a href="#home" class="footer-logo"
+                   aria-label="Prodesk IT Home">
+                    <img src="assets/prodesk-logo.png"
+                         alt="Prodesk IT"
+                         class="footer-logo-image">
+                </a>
+
+                <p>
+                    Technology with purpose.
+                    Engineering with impact.
+                </p>
+
+            </div>
+
+            <!-- FOOTER NAVIGATION -->
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Expertise</a></li>
+                    <li><a href="#approach">Our Approach</a></li>
+                </ul>
+
+            </div>
+
+            <!-- FOOTER CONTACT DETAILS -->
+            <div class="footer-column">
+
+                <h3>Get In Touch</h3>
+
+                <p class="footer-contact-intro">
+                    Bengaluru Corporate Office
+                </p>
+
+                <address>
+                    Unit 101, Oxford Towers, 139/88,<br>
+                    HAL Old Airport Road, Kodihalli,<br>
+                    Bangalore, Karnataka – 560008, India
+                </address>
+
+                <p class="footer-contact-intro footer-north-title">
+                    North India Development Center
+                </p>
+
+                <address>
+                    4th Floor, 91springboard building,<br>
+                    Plot No. D-107, Vyapar Marg,<br>
+                    Sector 2, Noida, Uttar Pradesh – 201301, India
+                </address>
+
+                <a class="footer-phone" href="tel:+918851407750">
+                    +91 88514 07750
+                </a>
+
+                <a class="footer-email" href="mailto:info@prodesk.in">
+                    info@prodesk.in
+                </a>
+
+                <div class="footer-socials" aria-label="Social media">
+                    <a href="https://www.linkedin.com/company/prodesk-it/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Prodesk IT on LinkedIn"
+                       title="LinkedIn">
+                        <span aria-hidden="true">in</span>
+                    </a>
+                </div>
+
+                <a href="https://prodesk.in/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Visit Official Website ↗
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom mx-auto flex w-full items-center justify-between">
+
+            <p>
+                © <span id="current-year">2026</span>
+                Prodesk IT. All Rights Reserved.
+            </p>
+
+            <a href="#home">Back to Top ↑</a>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
