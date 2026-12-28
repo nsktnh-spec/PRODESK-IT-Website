@@ -2108,4 +2108,17 @@ body.theme-light .contact-direct a:focus-visible {
     outline: 2px solid #805600;
     outline-offset: 4px;
 }
+/* Sticky Navbar Fix */
+html,
+body {
+    overflow-x: clip;
+}
+
+.site-header {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 99999 !important;
+    width: 100%;
+    align-self: start;
+}
 
